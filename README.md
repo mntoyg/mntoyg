@@ -619,33 +619,6 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 </div>
 
 ---
-
-## ⏱️ Coding Time & Language Statistics
-
-<div align="center">
-
-  <p>
-    <i>Tracking my coding journey, one hour at a time.</i>
-  </p>
-
-  <a href="https://wakatime.com/">
-    <img
-      src="https://img.shields.io/badge/WakaTime-Coding_Activity-00ADD8?style=for-the-badge&logo=wakatime&logoColor=white"
-      alt="WakaTime"
-    />
-  </a>
-
-</div>
-
-<br>
-
-### 📊 Programming Language Activity
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
-<br>
-
 ## 🐍 GitHub Contributions
 
 <div align="center">
