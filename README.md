@@ -646,23 +646,6 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 
 <br>
 
-### 📋 Lifetime Programming Hours
-
-> Manually maintained. Update using verified historical records.
-
-| Language | Total Hours |
-|:---|---:|
-| 🐍 Python | TBD |
-| ⚙️ C++ | TBD |
-| 🐹 Go | TBD |
-| 🦀 Rust | TBD |
-| 🟨 JavaScript | TBD |
-| 🔷 TypeScript | TBD |
-| 🖥️ Bash | TBD |
-| **Total** | **TBD** |
-
----
-
 ## 🐍 GitHub Contributions
 
 <div align="center">
