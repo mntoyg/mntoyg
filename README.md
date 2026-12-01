@@ -619,16 +619,6 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 </div>
 
 ---
-## 🐍 GitHub Contributions
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/mntoyg/mntoyg/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-  />
-</div>
-
----
 
 ## 📈 Development Metrics
 
