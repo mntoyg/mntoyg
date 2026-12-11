@@ -1,4 +1,3 @@
-
 # Thanapat Manasom 👋
 
 <br>
@@ -25,6 +24,12 @@
 
   <a href="https://www.linkedin.com/in/thanapat-manasom-19432a437/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.chess.com/member/lighttriad00">
+    <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com" />
+  </a>
+  <a href="https://lichess.org/@/Mntoyg">
+    <img src="https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white" alt="Lichess" />
   </a>
   <a href="https://github.com/mntoyg">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -183,6 +188,13 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 | 🟤 CodeChef | `mntoyg` | [View Profile](https://www.codechef.com/users/mntoyg) |
 | ⚫ AtCoder | `LightT` | [View Profile](https://atcoder.jp/users/LightT) |
 | 🔷 Topcoder | `d04x` | [View Profile](https://profiles.topcoder.com/d04x) |
+
+### ♟️ Chess Profiles
+
+| Platform | Username | Profile |
+|:---:|:---:|:---:|
+| Chess.com | `lighttriad00` | [View Profile](https://www.chess.com/member/lighttriad00) |
+| Lichess | `Mntoyg` | [View Profile](https://lichess.org/@/Mntoyg) |
 
 ### 🧠 Algorithmic Skills
 
