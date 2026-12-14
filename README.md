@@ -1,3 +1,4 @@
+
 # Thanapat Manasom 👋
 
 <br>
@@ -30,6 +31,9 @@
   </a>
   <a href="https://lichess.org/@/Mntoyg">
     <img src="https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white" alt="Lichess" />
+  </a>
+  <a href="https://free.theresanaiforthat.com/@lighttriadofficial/">
+    <img src="https://img.shields.io/badge/There's%20An%20AI%20For%20That-555555?style=for-the-badge" alt="There's An AI For That" />
   </a>
   <a href="https://github.com/mntoyg">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
