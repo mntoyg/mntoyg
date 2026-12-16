@@ -21,82 +21,123 @@
 
 <br>
 
-<div align="center">
+## 🔗 Profile Directory
 
-  <a href="https://www.linkedin.com/in/thanapat-manasom-19432a437/">
+**Jump to a category**
+
+[Social & Community](#social-and-community) · [AI Publishing & Discovery](#ai-publishing) · [Chess](#chess) · [Developer Communities](#developer-communities) · [Hackathons & Game Creators](#hackathons-and-creators)
+
+**Jump to detailed sections**
+
+[Competitive Programming](#competitive-programming) · [CTF & Cybersecurity](#ctf-and-cybersecurity) · [Hackathon Track](#hackathon-track) · [Game Jam Track](#game-jam-track) · [Technical Arsenal](#technical-arsenal)
+
+<a id='social-and-community'></a>
+
+### Social & Community
+
+<div align="center">
+<a href="https://www.linkedin.com/in/thanapat-manasom-19432a437/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.chess.com/member/lighttriad00">
-    <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com" />
-  </a>
-  <a href="https://lichess.org/@/Mntoyg">
-    <img src="https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white" alt="Lichess" />
-  </a>
-  <a href="https://free.theresanaiforthat.com/@lighttriadofficial/">
-    <img src="https://img.shields.io/badge/There's%20An%20AI%20For%20That-555555?style=for-the-badge" alt="There's An AI For That" />
-  </a>
-  <a href="https://github.com/mntoyg">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.producthunt.com/@lighttriad">
-    <img src="https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" />
-  </a>
-  <a href="https://discord.com/users/980758189635170354">
+<a href="https://discord.com/users/980758189635170354">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://www.reddit.com/user/Middle-Ad8249/">
+<a href="https://www.reddit.com/user/Middle-Ad8249/">
     <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" />
   </a>
-  <a href="https://medium.com/@hcrgamer100">
+<a href="https://medium.com/@hcrgamer100">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
-  <a href="https://bsky.app/profile/lighttriad00.bsky.social">
+<a href="https://bsky.app/profile/lighttriad00.bsky.social">
     <img src="https://img.shields.io/badge/Bluesky-0085FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" />
   </a>
-  <a href="https://daily.dev/lighttriad">
-    <img src="https://img.shields.io/badge/daily.dev-0A0A0A?style=for-the-badge&logo=dailydotdev&logoColor=white" alt="daily.dev" />
-  </a>
-  <a href="https://dev.to/mntoyg">
-    <img src="https://img.shields.io/badge/DEV_Community-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" />
-  </a>
-  <a href="https://www.patreon.com/YOUR_PATREON_USERNAME">
+<a href="https://www.patreon.com/YOUR_PATREON_USERNAME">
     <img src="https://img.shields.io/badge/Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white" alt="Patreon" />
   </a>
-  <a href="https://www.youtube.com/@LightTriadOfficial">
+<a href="https://www.youtube.com/@LightTriadOfficial">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="https://www.twitch.tv/lighttria00">
+<a href="https://www.twitch.tv/lighttria00">
     <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
   </a>
-  <a href="https://huggingface.co/LightTriad">
+</div>
+
+<a id='ai-publishing'></a>
+
+### AI Publishing & Discovery
+
+<div align="center">
+<a href="https://free.theresanaiforthat.com/@lighttriadofficial/">
+    <img src="https://img.shields.io/badge/There's%20An%20AI%20For%20That-555555?style=for-the-badge" alt="There's An AI For That" />
+  </a>
+<a href="https://www.producthunt.com/@lighttriad">
+    <img src="https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white" alt="Product Hunt" />
+  </a>
+<a href="https://huggingface.co/LightTriad">
     <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   </a>
-  <a href="https://www.kaggle.com/thanapatmanasom">
+<a href="https://www.kaggle.com/thanapatmanasom">
     <img src="https://img.shields.io/badge/Kaggle-00ADD8?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
   </a>
-  <a href="https://devpost.com/hcrgamer100">
+</div>
+
+<a id='chess'></a>
+
+### Chess
+
+<div align="center">
+<a href="https://www.chess.com/member/lighttriad00">
+    <img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com" />
+  </a>
+<a href="https://lichess.org/@/Mntoyg">
+    <img src="https://img.shields.io/badge/Lichess-000000?style=for-the-badge&logo=lichess&logoColor=white" alt="Lichess" />
+  </a>
+</div>
+
+<a id='developer-communities'></a>
+
+### Developer Communities
+
+<div align="center">
+<a href="https://github.com/mntoyg">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+<a href="https://daily.dev/lighttriad">
+    <img src="https://img.shields.io/badge/daily.dev-0A0A0A?style=for-the-badge&logo=dailydotdev&logoColor=white" alt="daily.dev" />
+  </a>
+<a href="https://dev.to/mntoyg">
+    <img src="https://img.shields.io/badge/DEV_Community-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" />
+  </a>
+</div>
+
+<a id='hackathons-and-creators'></a>
+
+### Hackathons & Game Creators
+
+<div align="center">
+<a href="https://devpost.com/hcrgamer100">
     <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost" />
   </a>
-  <a href="https://light-triad.itch.io/">
+<a href="https://light-triad.itch.io/">
     <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io" />
   </a>
-  <a href="https://dorahacks.io/home">
+<a href="https://dorahacks.io/home">
     <img src="https://img.shields.io/badge/DoraHacks-FF6B35?style=for-the-badge&logoColor=white" alt="DoraHacks" />
   </a>
-  <a href="https://www.hackquest.io/user/2464625">
+<a href="https://www.hackquest.io/user/2464625">
     <img src="https://img.shields.io/badge/HackQuest-FACC15?style=for-the-badge&logoColor=black" alt="HackQuest" />
   </a>
-  <a href="https://taikai.network/mntoyg">
+<a href="https://taikai.network/mntoyg">
     <img src="https://img.shields.io/badge/TAIKAI-6945ED?style=for-the-badge&logoColor=white" alt="TAIKAI" />
   </a>
-  <a href="https://devfolio.co/@LightTriad">
+<a href="https://devfolio.co/@LightTriad">
     <img src="https://img.shields.io/badge/Devfolio-3770FF?style=for-the-badge&logoColor=white" alt="Devfolio" />
   </a>
-  <a href="https://www.mlh.com/account/profile">
+<a href="https://www.mlh.com/account/profile">
     <img src="https://img.shields.io/badge/MLH-265A8F?style=for-the-badge&logoColor=white" alt="Major League Hacking" />
   </a>
-
 </div>
+
 
 <br>
 
@@ -126,6 +167,8 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 </div>
 
 ---
+
+<a id='competitive-programming'></a>
 
 ## 🏆 Competitive Programming
 
@@ -215,6 +258,8 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 
 ---
 
+<a id='ctf-and-cybersecurity'></a>
+
 ## 🛡️ Capture The Flag (CTF) & Cybersecurity
 
 <div align="center">
@@ -285,6 +330,8 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 - [ ] Malware Analysis & Threat Research
 
 ---
+
+<a id='hackathon-track'></a>
 
 ## 🚀 Hackathon Track
 
@@ -377,6 +424,8 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 
 ---
 
+<a id='game-jam-track'></a>
+
 ## 🎮 Game Jam Track
 
 <div align="center">
@@ -455,6 +504,8 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 - **Game Jams & Game Development:** Exploring gameplay programming, game mechanics, game AI, and interactive experiences.
 
 ---
+
+<a id='technical-arsenal'></a>
 
 ## 💻 Technical Arsenal
 
