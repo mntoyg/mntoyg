@@ -401,16 +401,6 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 
 <br>
 
-### 🏅 Hackathon History & Achievements
-
-> Tracking hackathon participation, project submissions, and achievements.
-
-| Event | Project | Platform | Result | Year |
-|:---|:---|:---|:---:|:---:|
-| TBD | TBD | TBD | TBD | TBD |
-
-<br>
-
 ### 🎯 Hackathon Learning Journey
 
 - [ ] Rapid Prototyping & MVP Development
@@ -466,16 +456,6 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
 ![Procedural Generation](https://img.shields.io/badge/Procedural_Generation-8E44AD?style=flat-square)
 
 </div>
-
-<br>
-
-### 🏅 Game Jam History & Projects
-
-> Tracking game jam participation, published games, and creative experiments.
-
-| Game Jam | Game Title | Platform | Result | Year |
-|:---|:---|:---|:---:|:---:|
-| TBD | TBD | itch.io | TBD | TBD |
 
 <br>
 
