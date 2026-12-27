@@ -108,6 +108,9 @@
 <a href="https://dev.to/mntoyg">
     <img src="https://img.shields.io/badge/DEV_Community-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV Community" />
   </a>
+<a href="https://news.ycombinator.com/user?id=LightTriad00">
+    <img src="https://img.shields.io/badge/Hacker_News-F0652F?style=for-the-badge&logo=ycombinator&logoColor=white" alt="Hacker News" />
+  </a>
 </div>
 
 <a id='hackathons-and-creators'></a>
@@ -696,3 +699,4 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
   </a>
 
 </div>
+
