@@ -111,6 +111,9 @@
 <a href="https://news.ycombinator.com/user?id=LightTriad00">
     <img src="https://img.shields.io/badge/Hacker_News-F0652F?style=for-the-badge&logo=ycombinator&logoColor=white" alt="Hacker News" />
   </a>
+<a href="https://gitlab.com/mntoyg">
+    <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+  </a
 </div>
 
 <a id='hackathons-and-creators'></a>
@@ -699,4 +702,5 @@ With experience in competitive hackathons, I enjoy tackling complex engineering 
   </a>
 
 </div>
+
 
